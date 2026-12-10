@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IronHouse Gym</title>
+  <link rel="stylesheet" href="simple-style.css">
+</head>
+
+<body>
+
+  <!-- Menu -->
+  <header>
+    <h2>IRON<span>HOUSE</span></h2>
+    <nav>
+      <button onclick="showPage('home')">Home</button>
+      <button onclick="showPage('trainers')">Trainers</button>
+      <button onclick="showPage('join')">Join</button>
+    </nav>
+  </header>
+
+  <!-- PAGE 1: Home -->
+  <div id="home" class="page show">
+    <h1>Lift. Learn. Belong.</h1>
+    <div class="box">
+      Total members: <div class="big" id="total"></div>
+    </div>
+    <h2>Membership Plans</h2>
+    <div id="plans"></div>
+    <button class="btn" onclick="showPage('join')">Join Today</button>
+  </div>
+
+  <!-- PAGE 2: Trainers -->
+  <div id="trainers" class="page">
+    <h1>Our Trainers</h1>
+    <div id="trainerList"></div>
+  </div>
+
+  <!-- PAGE 3: Join -->
+  <div id="join" class="page">
+    <h1>Join the Gym</h1>
+    <div class="box">
+      <label>Name</label>
+      <input id="name" placeholder="Your name">
+      <label>Plan</label>
+      <select id="plan"></select>
+      <button class="btn" onclick="addMember()">Join</button>
+      <p id="msg"></p>
+    </div>
+    <h3>New members</h3>
+    <ul id="memberList"></ul>
+  </div>
+
+  <script src="simple-script.js"></script>
+</body>
+</html>
